@@ -1,0 +1,104 @@
+{
+  "theme": "dark",
+  "project_name": "VMG Enterprises",
+  "app_type": "hybrid_fullstack",
+  "typography": {
+    "headings": {
+      "font": "Anton",
+      "fallback": "sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');",
+      "usage": "Use for all massive, kinetic, bold text. text-6xl to text-[10vw]. Apply tracking-tight or uppercase to maximize the industrial brutalist feel."
+    },
+    "body": {
+      "font": "Manrope",
+      "fallback": "sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&display=swap');",
+      "usage": "Use for all body text, paragraphs, buttons, and admin dashboard data."
+    },
+    "marquee": {
+      "font": "Oswald",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&display=swap');",
+      "usage": "Use for the editorial marquee tape."
+    }
+  },
+  "colors": {
+    "background": "#050505",
+    "foreground": "#F5F5F5",
+    "primary": "#DFFF00",
+    "primary_foreground": "#000000",
+    "secondary": "#1A1A1A",
+    "secondary_foreground": "#FFFFFF",
+    "muted": "#121212",
+    "muted_foreground": "#808080",
+    "border": "#262626",
+    "card": "#0A0A0A",
+    "card_foreground": "#F5F5F5",
+    "accent": "#FF2A00",
+    "accent_foreground": "#FFFFFF",
+    "description": "Archetype: 'The Performance Pro' mixed with 'Swiss Brutalism'. Extreme high-contrast. Use the 'Volt' yellow (#DFFF00) sparingly for primary CTAs and hover states. Never use generic blue."
+  },
+  "layout_and_spacing": {
+    "general": "Embrace negative space. Use massive paddings (py-24, py-32) between sections. For the admin panel, switch to dense Mode B bento-grid.",
+    "hero": "100vh full bleed. Center aligned kinetic typography block overlaying a dark, heavily muted background video or image (bg-black/60).",
+    "manifesto": "Numbered chapters using overlapping layers. The massive numbers (e.g., '01', '02') should be absolute positioned behind the text/images.",
+    "product_catalog": "Bento-style grid (Mode A) with clipped product photography. Let the photos break out of their frames on hover using Framer Motion.",
+    "borders_and_radius": "Sharp edges only. border-radius: 0. Every card, button, and container must be an absolute rectangle. Use 1px borders (border-[#262626]) to define space."
+  },
+  "visual_enhancers": {
+    "surface": "Solid colors only. No glassmorphism. It is a raw, industrial sports manufacturer, not a consumer SaaS.",
+    "motion": "Heavy use of framer-motion. The hero must feature a 'line-by-line masked text reveal' on load. Use `react-lenis` for buttery smooth momentum scrolling. Parallax images lightly on scroll.",
+    "components": "Marketing side uses raw HTML/Tailwind with Framer Motion. Admin/Cart side uses Shadcn UI, completely stripped of its default 'Vercel' look (make it sharp, high contrast, dark mode)."
+  },
+  "media": {
+    "images": "All images must have a cinematic, dark, intense sports feel or raw industrial warehouse vibe. Use CSS overlays or mix-blend-mode to integrate them perfectly."
+  },
+  "instructions_to_main_agent": [
+    "INSTALL DEPENDENCIES: framer-motion, @studio-freight/react-lenis, react-fast-marquee, @phosphor-icons/react, clsx, tailwind-merge, sonner, react-router-dom.",
+    "GLOBAL SETUP: Update index.css to set root CSS variables for colors, zero out border-radius (--radius: 0), and add font imports (Anton, Manrope, Oswald). Use custom scrollbar styling hiding the gutter.",
+    "SMOOTH SCROLL: Wrap the App or main routes in `<ReactLenis root>`.",
+    "HERO COMPONENT: Create a full-screen, heavy kinetic hero. Use Framer Motion to mask and reveal text line-by-line (e.g., 'VMG ENTERPRISES', 'SPORTS GOODS', 'MANUFACTURE & WHOLESALE'). Overlay on the athlete running image with bg-black/60.",
+    "PRODUCT CATALOG: Build a dense grid for categories: Cricket, Basketball, Football, Volleyball, Tennis, Badminton, Lawn Tennis, Karate, Gym Equipment, Athletics. Use clipped frames and scale up images on hover.",
+    "MANIFESTO SECTION: 3 chapters (1. Manufacture, 2. Supply, 3. Wholesale). Use massive absolute-positioned numbers (text-[15vw] text-zinc-900) behind the content.",
+    "MARQUEE: Implement `react-fast-marquee` tape. 'MANUFACTURE / SUPPLY / WHOLESALE / CRICKET / BASKETBALL...' in uppercase Oswald font, text-4xl or larger, bordered top and bottom.",
+    "CONTACT & FOOTER: Massive typography in footer. Include Phone: 98978609..., Email, and Address. Use Volt Yellow on hover for the phone number.",
+    "ADMIN & CART FLOW: Create a clean, industrial drawer/modal for the Cart and Wholesale Inquiry flow. Create an /admin route with a dashboard using the Mode B High-Density grid. Stick to sharp edges and high contrast.",
+    "ACCESSIBILITY: Ensure Volt Yellow text against black passes contrast checks. Add data-testid attributes to all interactive elements."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Never use generic centered layouts or simplistic gradients.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "DO NOT apply universal transitions (e.g., transition: all). Add specific transitions.",
+    "DO NOT center align the app container (.App { text-align: center; } is banned).",
+    "Use modern sharp or pill-shaped buttons with hover micro-interactions (e.g. scale up, arrow move).",
+    "Never use AI emoji characters.",
+    "Use sonner for toast notifications.",
+    "Prioritize optical alignment.",
+    "Make sure everything is responsive."
+  ],
+  "image_urls": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwxfHxhdGhsZXRlJTIwdHJhaW5pbmclMjBpbnRlbnNpdHl8ZW58MHx8fHwxNzgyOTUyNDY5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Athlete running on track, use with heavy dark overlay (bg-black/70) to let kinetic text pop."
+    },
+    "manifesto_manufacture": {
+      "url": "https://images.unsplash.com/photo-1496247749665-49cf5b1022e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwzfHxtYW51ZmFjdHVyaW5nJTIwd2FyZWhvdXNlJTIwaW5kdXN0cmlhbHxlbnwwfHx8fDE3ODQyOTM1MjV8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Industrial factory interior for chapter 1."
+    },
+    "manifesto_wholesale": {
+      "url": "https://images.unsplash.com/photo-1553413077-190dd305871c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwyfHxtYW51ZmFjdHVyaW5nJTIwd2FyZWhvdXNlJTIwaW5kdXN0cmlhbHxlbnwwfHx8fDE3ODQyOTM1MjV8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Large warehouse with boxes for chapter 2/3."
+    },
+    "product_category_gym": {
+      "url": "https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwyfHxhdGhsZXRlJTIwdHJhaW5pbmclMjBpbnRlbnNpdHl8ZW58MHx8fHwxNzgyOTUyNDY5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Woman weightlifting (Gym equipment category)."
+    },
+    "product_category_athletics": {
+      "url": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHw0fHxhdGhsZXRlJTIwdHJhaW5pbmclMjBpbnRlbnNpdHl8ZW58MHx8fHwxNzgyOTUyNDY5fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Barbell / intense training."
+    },
+    "product_category_general": {
+      "url": "https://images.unsplash.com/photo-1734630341082-0fec0e10126c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwyfHxkYXJrJTIwc3BvcnRzJTIwZXF1aXBtZW50fGVufDB8fHx8MTc4NTE1ODkyN3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Dumbbell row for general sports product aesthetic."
+    }
+  }
+}
